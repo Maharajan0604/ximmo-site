@@ -31,7 +31,7 @@ export default function Hero() {
 
             <div className="mt-10 flex flex-col sm:flex-row gap-3">
               <Link
-                href="/"
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-xl bg-black px-6 py-3 text-sm font-medium text-white hover:bg-gray-800 transition dark:bg-white dark:text-black dark:hover:bg-gray-200"
               >
                 Get Started <ArrowRight className="ml-2 h-4 w-4" />
